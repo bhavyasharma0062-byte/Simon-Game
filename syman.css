@@ -1,0 +1,37 @@
+body{
+    text-align: center;
+    background-color: #DFFFD6;
+}
+
+.btn{
+    height: 200px;
+   
+    text-indent: -9999px;
+
+    width:200px;
+    border-radius: 25%;
+    border: 10px solid black;
+    margin:10px 5px 10px 5px;
+}
+.btn-container{
+display: flex;
+justify-content: center;
+justify-items: center;
+flex-wrap: wrap;
+}
+.red{
+   background-color: #ff4500;
+}
+.blue{
+   background-color: #00bfff;
+}
+.yellow{
+   background-color: yellow;
+}
+.green{
+   background-color: greenyellow;
+}
+
+.flash{
+background-color: white;
+}
